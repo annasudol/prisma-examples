@@ -4,9 +4,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.js",
-    "dev": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && tsc --watch"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "4.20241022.0",
@@ -18,7 +18,7 @@
   "dependencies": {
     "@prisma/client": "5.21.1",
     "@prisma/extension-pulse": "1.2.0",
-    "@types/node": "22.8.2",
+    "@types/node": "22.8.4",
     "dotenv": "16.4.5",
     "inngest": "3.25.0"
   },

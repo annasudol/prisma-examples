@@ -1,7 +1,7 @@
 {
   "name": "typescript-grpc",
   "scripts": {
-    "dev": "ts-node ./server/server.ts",
+    "dev": "node init && ts-node ./server/server.ts",
     "seed": "ts-node prisma/seed.ts",
     "feed": "ts-node ./client/feed.ts",
     "filterPosts": "ts-node ./client/filterPosts.ts",
@@ -19,7 +19,7 @@
     "protobufjs": "7.4.0"
   },
   "devDependencies": {
-    "@types/node": "22.8.2",
+    "@types/node": "22.8.4",
     "prisma": "5.21.1",
     "ts-node": "10.9.2",
     "typescript": "5.6.3"

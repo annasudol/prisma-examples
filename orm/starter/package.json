@@ -4,12 +4,12 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "build": "tsc",
-    "start": "tsx src/index.ts",
-    "dev": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && tsx src/index.ts",
+    "dev": "node init && tsc --watch"
   },
   "devDependencies": {
-    "@types/node": "22.8.2",
+    "@types/node": "22.8.4",
     "nodemon": "3.1.7",
     "prisma": "5.21.1",
     "tsx": "4.19.2",
