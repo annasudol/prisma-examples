@@ -7,8 +7,8 @@
     "seed": "tsx prisma/seed.ts"
   },
   "scripts": {
-    "start": "tsx src/index.ts",
-    "dev": "tsx src/index.ts --watch",
+    "start": "node init && tsx src/index.ts",
+    "dev": "node init && tsx src/index.ts --watch",
     "test": "tsx src/index.ts",
     "debug": "tsx src/index.ts"
   },
@@ -19,7 +19,7 @@
     "@prisma/client": "5.21.1"
   },
   "devDependencies": {
-    "@types/node": "22.8.2",
+    "@types/node": "22.8.4",
     "prisma": "5.21.1",
     "tsx": "4.19.2"
   }

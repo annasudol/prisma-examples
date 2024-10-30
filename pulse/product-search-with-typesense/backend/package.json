@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "dev": "wrangler dev src/server.ts --test-scheduled",
+    "dev": "node init && wrangler dev src/server.ts --test-scheduled",
     "deploy": "wrangler deploy --minify src/server.ts",
     "migrate": "dotenv -e .dev.vars -- npx prisma migrate dev"
   },

@@ -19,8 +19,8 @@ misc/**/migrations/
 databases/**/migrations/
 experimental/**/*.db
 .next
-.vscode/
 .nuxt
 dev.db
 *.env*
 !.env.example
+config.bat

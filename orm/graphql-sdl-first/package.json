@@ -1,7 +1,7 @@
 {
   "name": "typescript-graphql",
   "scripts": {
-    "dev": "ts-node-dev --no-notify --respawn --transpile-only src/server"
+    "dev": "node init && ts-node-dev --no-notify --respawn --transpile-only src/server"
   },
   "prettier": {
     "semi": false,
@@ -15,7 +15,7 @@
     "graphql-yoga": "5.7.0"
   },
   "devDependencies": {
-    "@types/node": "22.8.2",
+    "@types/node": "22.8.4",
     "prisma": "5.21.1",
     "ts-node": "10.9.2",
     "ts-node-dev": "2.0.0",
